@@ -63,7 +63,7 @@ vboxmanage list vms
 vagrant up
 vagrant ssh
 
-scp $YOUR_COMPUTER:/home/jcelerier/Command_Line_Tools_for_Xcode_11.5.dmg .
+scp $YOUR_COMPUTER:/path/to/Command_Line_Tools_for_Xcode_11.5.dmg .
 hdiutil attach Command_Line_Tools_for_Xcode_11.5.dmg
 
 sudo installer -pkg "/Volumes/Command Line Developer Tools/Command Line Tools.pkg" -target /
